@@ -2,8 +2,16 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-11-21T06:30:23+00:00",
+  "feedUpdatedAt": "2026-11-24T16:00:01+00:00",
   "videos": [
+    {
+      "videoId": "BFe-1A4Omj0",
+      "title": "اجرای همزمان Claude Code و Codex روی یک پروژه با Herdr",
+      "publishedAt": "2026-11-24T16:00:00+00:00",
+      "updatedAt": "2026-11-24T16:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=BFe-1A4Omj0",
+      "thumbnail": "https://i.ytimg.com/vi/BFe-1A4Omj0/maxresdefault.jpg"
+    },
     {
       "videoId": "IqyqVpcVHkc",
       "title": "گوگل Gemini 4 Neon رو معرفی کرد | قدرت بالا با هزینه کمتر #هوش_مصنوعی",
@@ -16,7 +24,7 @@
       "videoId": "nl2TdF1simg",
       "title": "مقایسه GPT-6.2 Sol vs Astra | آیا Sol حریف Astra می‌شه؟",
       "publishedAt": "2026-11-18T16:30:30+00:00",
-      "updatedAt": "2026-11-18T18:33:51+00:00",
+      "updatedAt": "2026-11-21T21:47:29+00:00",
       "url": "https://www.youtube.com/watch?v=nl2TdF1simg",
       "thumbnail": "https://i.ytimg.com/vi/nl2TdF1simg/maxresdefault.jpg"
     },
@@ -91,14 +99,6 @@
       "updatedAt": "2026-11-20T03:46:53+00:00",
       "url": "https://www.youtube.com/watch?v=ZT4ZK5kjGGQ",
       "thumbnail": "https://i.ytimg.com/vi/ZT4ZK5kjGGQ/maxresdefault.jpg"
-    },
-    {
-      "videoId": "YdKbPKSZBro",
-      "title": "نبرد غول‌ها: Claude Mythos در برابر Google Carbon #ClaudeAI #Google",
-      "publishedAt": "2026-11-11T03:30:17+00:00",
-      "updatedAt": "2026-11-20T04:16:22+00:00",
-      "url": "https://www.youtube.com/watch?v=YdKbPKSZBro",
-      "thumbnail": "https://i.ytimg.com/vi/YdKbPKSZBro/maxresdefault.jpg"
     }
   ]
 }
