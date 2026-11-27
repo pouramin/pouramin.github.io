@@ -2,8 +2,16 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-11-25T09:14:45+00:00",
+  "feedUpdatedAt": "2026-11-27T15:30:34+00:00",
   "videos": [
+    {
+      "videoId": "Iy8GiZ4-YjE",
+      "title": "جمنای پرو رایگان؟ مهندسی معکوس یه افزونه‌ی مخرب با هوش مصنوعی",
+      "publishedAt": "2026-11-27T15:30:32+00:00",
+      "updatedAt": "2026-11-27T15:30:34+00:00",
+      "url": "https://www.youtube.com/watch?v=Iy8GiZ4-YjE",
+      "thumbnail": "https://i.ytimg.com/vi/Iy8GiZ4-YjE/maxresdefault.jpg"
+    },
     {
       "videoId": "BFe-1A4Omj0",
       "title": "اجرای همزمان Claude Code و Codex روی یک پروژه با Herdr",
@@ -32,7 +40,7 @@
       "videoId": "roUko5GB800",
       "title": "مدل‌های جدید GPT منتشر شدن، GPT-6.2 Astra, GPT-6.2 Sol چه فرقی دارن؟",
       "publishedAt": "2026-11-18T03:30:25+00:00",
-      "updatedAt": "2026-11-20T22:01:20+00:00",
+      "updatedAt": "2026-11-24T20:27:05+00:00",
       "url": "https://www.youtube.com/watch?v=roUko5GB800",
       "thumbnail": "https://i.ytimg.com/vi/roUko5GB800/maxresdefault.jpg"
     },
@@ -56,7 +64,7 @@
       "videoId": "4Xs-lwsbUR4",
       "title": "بالاخره نسخه 1 llama منتشر شد! چه تغییری کرده؟  #هوش_مصنوعی",
       "publishedAt": "2026-11-15T03:30:22+00:00",
-      "updatedAt": "2026-11-19T12:20:59+00:00",
+      "updatedAt": "2026-11-27T01:33:53+00:00",
       "url": "https://www.youtube.com/watch?v=4Xs-lwsbUR4",
       "thumbnail": "https://i.ytimg.com/vi/4Xs-lwsbUR4/maxresdefault.jpg"
     },
@@ -91,14 +99,6 @@
       "updatedAt": "2026-11-20T04:15:10+00:00",
       "url": "https://www.youtube.com/watch?v=C8wZxrfdB2c",
       "thumbnail": "https://i.ytimg.com/vi/C8wZxrfdB2c/maxresdefault.jpg"
-    },
-    {
-      "videoId": "ZT4ZK5kjGGQ",
-      "title": "آموزش جامع OmniRoute | بخش Combos و Combo Studio (قسمت 2)",
-      "publishedAt": "2026-11-11T14:34:44+00:00",
-      "updatedAt": "2026-11-20T03:46:53+00:00",
-      "url": "https://www.youtube.com/watch?v=ZT4ZK5kjGGQ",
-      "thumbnail": "https://i.ytimg.com/vi/ZT4ZK5kjGGQ/maxresdefault.jpg"
     }
   ]
 }
