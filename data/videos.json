@@ -2,8 +2,16 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-11-28T07:57:25+00:00",
+  "feedUpdatedAt": "2026-11-30T07:16:07+00:00",
   "videos": [
+    {
+      "videoId": "tDiNrGhBUQM",
+      "title": "راز تصمیم‌گیری هوشمند با Claude Advisor #ClaudeAI #هوش_مصنوعی",
+      "publishedAt": "2026-11-30T03:30:32+00:00",
+      "updatedAt": "2026-11-30T07:16:07+00:00",
+      "url": "https://www.youtube.com/watch?v=tDiNrGhBUQM",
+      "thumbnail": "https://i.ytimg.com/vi/tDiNrGhBUQM/maxresdefault.jpg"
+    },
     {
       "videoId": "Iy8GiZ4-YjE",
       "title": "جمنای پرو رایگان؟ مهندسی معکوس یه افزونه‌ی مخرب با هوش مصنوعی",
@@ -91,14 +99,6 @@
       "updatedAt": "2026-11-20T19:38:55+00:00",
       "url": "https://www.youtube.com/watch?v=o1n93OGJUBg",
       "thumbnail": "https://i.ytimg.com/vi/o1n93OGJUBg/maxresdefault.jpg"
-    },
-    {
-      "videoId": "C8wZxrfdB2c",
-      "title": "گوگل مدل های جدید Gemini-Decisions 1 و AlphaGenome 2 رو معرفی کرد",
-      "publishedAt": "2026-11-12T03:30:38+00:00",
-      "updatedAt": "2026-11-20T04:15:10+00:00",
-      "url": "https://www.youtube.com/watch?v=C8wZxrfdB2c",
-      "thumbnail": "https://i.ytimg.com/vi/C8wZxrfdB2c/maxresdefault.jpg"
     }
   ]
 }
