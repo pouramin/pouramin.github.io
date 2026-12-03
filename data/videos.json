@@ -2,13 +2,37 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-12-02T00:51:15+00:00",
+  "feedUpdatedAt": "2026-12-03T03:30:08+00:00",
   "videos": [
+    {
+      "videoId": "3IJlWAPGkCk",
+      "title": "مدل‌های صوتی جدید Gemini 4  منتشر شدند! ایجنت‌های Chat GPT برای کاربران پلاس",
+      "publishedAt": "2026-12-03T03:30:08+00:00",
+      "updatedAt": "2026-12-03T03:30:08+00:00",
+      "url": "https://www.youtube.com/watch?v=3IJlWAPGkCk",
+      "thumbnail": "https://i.ytimg.com/vi/3IJlWAPGkCk/maxresdefault.jpg"
+    },
+    {
+      "videoId": "BqxPMIzV0YY",
+      "title": "Hooks در Claude Code: کنترل قطعی به‌جای راهنما (PreToolUse و PostToolUse)",
+      "publishedAt": "2026-12-02T17:52:14+00:00",
+      "updatedAt": "2026-12-02T17:52:18+00:00",
+      "url": "https://www.youtube.com/watch?v=BqxPMIzV0YY",
+      "thumbnail": "https://i.ytimg.com/vi/BqxPMIzV0YY/maxresdefault.jpg"
+    },
+    {
+      "videoId": "NPkZIAIP3a8",
+      "title": "آمازون ارگو(Amazon Ergo 1.0) منتشر شد  #هوش_مصنوعی",
+      "publishedAt": "2026-12-02T03:30:08+00:00",
+      "updatedAt": "2026-12-02T07:34:52+00:00",
+      "url": "https://www.youtube.com/watch?v=NPkZIAIP3a8",
+      "thumbnail": "https://i.ytimg.com/vi/NPkZIAIP3a8/maxresdefault.jpg"
+    },
     {
       "videoId": "9VT12UVxRfo",
       "title": "DeepSeek V4.1 رایگان و بدون سانسور | بدون ویزا کارت و شماره خارجی",
       "publishedAt": "2026-12-01T16:00:07+00:00",
-      "updatedAt": "2026-12-02T00:49:46+00:00",
+      "updatedAt": "2026-12-02T08:03:52+00:00",
       "url": "https://www.youtube.com/watch?v=9VT12UVxRfo",
       "thumbnail": "https://i.ytimg.com/vi/9VT12UVxRfo/maxresdefault.jpg"
     },
@@ -75,30 +99,6 @@
       "updatedAt": "2026-11-21T06:30:23+00:00",
       "url": "https://www.youtube.com/watch?v=HMqI-5vNY8E",
       "thumbnail": "https://i.ytimg.com/vi/HMqI-5vNY8E/maxresdefault.jpg"
-    },
-    {
-      "videoId": "OgTwEqD6QL4",
-      "title": "دسترسی رایگان به Claude Fable 5.2 بدون خرید اشتراک؟! netlify رو تست کردم",
-      "publishedAt": "2026-11-16T16:00:11+00:00",
-      "updatedAt": "2026-11-19T21:51:00+00:00",
-      "url": "https://www.youtube.com/watch?v=OgTwEqD6QL4",
-      "thumbnail": "https://i.ytimg.com/vi/OgTwEqD6QL4/maxresdefault.jpg"
-    },
-    {
-      "videoId": "4Xs-lwsbUR4",
-      "title": "بالاخره نسخه 1 llama منتشر شد! چه تغییری کرده؟  #هوش_مصنوعی",
-      "publishedAt": "2026-11-15T03:30:22+00:00",
-      "updatedAt": "2026-11-27T01:33:53+00:00",
-      "url": "https://www.youtube.com/watch?v=4Xs-lwsbUR4",
-      "thumbnail": "https://i.ytimg.com/vi/4Xs-lwsbUR4/maxresdefault.jpg"
-    },
-    {
-      "videoId": "cSGd9ZhX_j8",
-      "title": "بررسی امنیتی با هوش مصنوعی؟ | پیدا کردن باگ با security-audit از Cloudflare",
-      "publishedAt": "2026-11-14T15:00:21+00:00",
-      "updatedAt": "2026-11-20T03:46:33+00:00",
-      "url": "https://www.youtube.com/watch?v=cSGd9ZhX_j8",
-      "thumbnail": "https://i.ytimg.com/vi/cSGd9ZhX_j8/maxresdefault.jpg"
     }
   ]
 }
