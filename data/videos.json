@@ -2,13 +2,29 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-12-03T03:30:08+00:00",
+  "feedUpdatedAt": "2026-12-04T09:06:12+00:00",
   "videos": [
+    {
+      "videoId": "PH0hrSM_T4E",
+      "title": "ساخت بازی با Pillowfort گوگل | نبض هوش مصنوعی",
+      "publishedAt": "2026-12-04T03:30:34+00:00",
+      "updatedAt": "2026-12-04T09:06:12+00:00",
+      "url": "https://www.youtube.com/watch?v=PH0hrSM_T4E",
+      "thumbnail": "https://i.ytimg.com/vi/PH0hrSM_T4E/maxresdefault.jpg"
+    },
+    {
+      "videoId": "vFDMu7zlD24",
+      "title": "Subagent در Claude Code: کار شلوغ توی context جدا، فقط خلاصه برمی‌گرده",
+      "publishedAt": "2026-12-03T18:30:36+00:00",
+      "updatedAt": "2026-12-03T18:30:42+00:00",
+      "url": "https://www.youtube.com/watch?v=vFDMu7zlD24",
+      "thumbnail": "https://i.ytimg.com/vi/vFDMu7zlD24/maxresdefault.jpg"
+    },
     {
       "videoId": "3IJlWAPGkCk",
       "title": "مدل‌های صوتی جدید Gemini 4  منتشر شدند! ایجنت‌های Chat GPT برای کاربران پلاس",
       "publishedAt": "2026-12-03T03:30:08+00:00",
-      "updatedAt": "2026-12-03T03:30:08+00:00",
+      "updatedAt": "2026-12-03T07:46:55+00:00",
       "url": "https://www.youtube.com/watch?v=3IJlWAPGkCk",
       "thumbnail": "https://i.ytimg.com/vi/3IJlWAPGkCk/maxresdefault.jpg"
     },
@@ -48,7 +64,7 @@
       "videoId": "tDiNrGhBUQM",
       "title": "راز تصمیم‌گیری هوشمند با Claude Advisor #ClaudeAI #هوش_مصنوعی",
       "publishedAt": "2026-11-30T03:30:32+00:00",
-      "updatedAt": "2026-12-02T00:40:08+00:00",
+      "updatedAt": "2026-12-02T21:35:23+00:00",
       "url": "https://www.youtube.com/watch?v=tDiNrGhBUQM",
       "thumbnail": "https://i.ytimg.com/vi/tDiNrGhBUQM/maxresdefault.jpg"
     },
@@ -83,22 +99,6 @@
       "updatedAt": "2026-11-21T21:47:29+00:00",
       "url": "https://www.youtube.com/watch?v=nl2TdF1simg",
       "thumbnail": "https://i.ytimg.com/vi/nl2TdF1simg/maxresdefault.jpg"
-    },
-    {
-      "videoId": "roUko5GB800",
-      "title": "مدل‌های جدید GPT منتشر شدن، GPT-6.2 Astra, GPT-6.2 Sol چه فرقی دارن؟",
-      "publishedAt": "2026-11-18T03:30:25+00:00",
-      "updatedAt": "2026-11-24T20:27:05+00:00",
-      "url": "https://www.youtube.com/watch?v=roUko5GB800",
-      "thumbnail": "https://i.ytimg.com/vi/roUko5GB800/maxresdefault.jpg"
-    },
-    {
-      "videoId": "HMqI-5vNY8E",
-      "title": "چرا باید همین الان از TokenEconomizer استفاده کنی؟ ⚡ #هوش_مصنوعی #AI",
-      "publishedAt": "2026-11-17T03:30:12+00:00",
-      "updatedAt": "2026-11-21T06:30:23+00:00",
-      "url": "https://www.youtube.com/watch?v=HMqI-5vNY8E",
-      "thumbnail": "https://i.ytimg.com/vi/HMqI-5vNY8E/maxresdefault.jpg"
     }
   ]
 }
