@@ -2,8 +2,32 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-12-04T09:06:12+00:00",
+  "feedUpdatedAt": "2026-12-05T09:45:03+00:00",
   "videos": [
+    {
+      "videoId": "04laan2Lf_Y",
+      "title": "مدل 2.74 تریلیونی MiniMax M4 منتشر شد، Qwen4 هم رسید  #هوش_مصنوعی",
+      "publishedAt": "2026-12-05T03:30:18+00:00",
+      "updatedAt": "2026-12-05T09:45:03+00:00",
+      "url": "https://www.youtube.com/watch?v=04laan2Lf_Y",
+      "thumbnail": "https://i.ytimg.com/vi/04laan2Lf_Y/maxresdefault.jpg"
+    },
+    {
+      "videoId": "TtifSTll7Uk",
+      "title": "Skills در Claude Code: دستورالعمل تکراری رو یک بار بنویس (SKILL.md)",
+      "publishedAt": "2026-12-04T19:00:37+00:00",
+      "updatedAt": "2026-12-04T19:00:39+00:00",
+      "url": "https://www.youtube.com/watch?v=TtifSTll7Uk",
+      "thumbnail": "https://i.ytimg.com/vi/TtifSTll7Uk/maxresdefault.jpg"
+    },
+    {
+      "videoId": "IrMv24u32PE",
+      "title": "با Rever Browser از روی یه سایت، اپ دسکتاپ ساختم | مهندسی معکوس با AI",
+      "publishedAt": "2026-12-04T15:00:38+00:00",
+      "updatedAt": "2026-12-05T09:09:32+00:00",
+      "url": "https://www.youtube.com/watch?v=IrMv24u32PE",
+      "thumbnail": "https://i.ytimg.com/vi/IrMv24u32PE/maxresdefault.jpg"
+    },
     {
       "videoId": "PH0hrSM_T4E",
       "title": "ساخت بازی با Pillowfort گوگل | نبض هوش مصنوعی",
@@ -70,35 +94,11 @@
     },
     {
       "videoId": "Iy8GiZ4-YjE",
-      "title": "جمنای پرو رایگان؟ مهندسی معکوس یه افزونه‌ی مخرب با هوش مصنوعی",
+      "title": "جمنای پرو رایگان 18 ماهه؟ مهندسی معکوس یه افزونه‌ی مخرب با هوش مصنوعی",
       "publishedAt": "2026-11-27T15:30:32+00:00",
-      "updatedAt": "2026-12-02T00:51:15+00:00",
+      "updatedAt": "2026-12-04T19:46:06+00:00",
       "url": "https://www.youtube.com/watch?v=Iy8GiZ4-YjE",
       "thumbnail": "https://i.ytimg.com/vi/Iy8GiZ4-YjE/maxresdefault.jpg"
-    },
-    {
-      "videoId": "BFe-1A4Omj0",
-      "title": "اجرای همزمان Claude Code و Codex روی یک پروژه با Herdr",
-      "publishedAt": "2026-11-24T16:00:00+00:00",
-      "updatedAt": "2026-12-02T00:47:47+00:00",
-      "url": "https://www.youtube.com/watch?v=BFe-1A4Omj0",
-      "thumbnail": "https://i.ytimg.com/vi/BFe-1A4Omj0/maxresdefault.jpg"
-    },
-    {
-      "videoId": "IqyqVpcVHkc",
-      "title": "گوگل Gemini 4 Neon رو معرفی کرد | قدرت بالا با هزینه کمتر #هوش_مصنوعی",
-      "publishedAt": "2026-11-19T15:00:03+00:00",
-      "updatedAt": "2026-12-02T00:43:58+00:00",
-      "url": "https://www.youtube.com/watch?v=IqyqVpcVHkc",
-      "thumbnail": "https://i.ytimg.com/vi/IqyqVpcVHkc/maxresdefault.jpg"
-    },
-    {
-      "videoId": "nl2TdF1simg",
-      "title": "مقایسه GPT-6.2 Sol vs Astra | آیا Sol حریف Astra می‌شه؟",
-      "publishedAt": "2026-11-18T16:30:30+00:00",
-      "updatedAt": "2026-11-21T21:47:29+00:00",
-      "url": "https://www.youtube.com/watch?v=nl2TdF1simg",
-      "thumbnail": "https://i.ytimg.com/vi/nl2TdF1simg/maxresdefault.jpg"
     }
   ]
 }
