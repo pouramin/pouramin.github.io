@@ -1,8 +1,18 @@
 {
   "owner": "pouramin",
   "generatedFrom": "public TunnelLab companion repositories",
-  "count": 9,
+  "count": 10,
   "entries": [
+    {
+      "repo": "AIEngineer",
+      "title": "نقشه راه مهندس هوش مصنوعی 2027 | TunnelLab",
+      "headline": "از صفر تا مهندس هوش مصنوعی",
+      "description": "نقشه راه فارسی مهندسی کاربردی هوش مصنوعی از صفر تا بازار کار؛ 12 مرحله، منابع رایگان، تمرین و پیگیری پیشرفت.",
+      "siteUrl": "https://pouramin.dev/AIEngineer/",
+      "repoUrl": "https://github.com/pouramin/AIEngineer",
+      "createdAt": "2026-12-06T16:30:54Z",
+      "updatedAt": "2026-12-06T16:37:28Z"
+    },
     {
       "repo": "Astra-Sol-6.2",
       "title": "Astra vs Sol 6.2 | TunnelLab Visual Experiments",
