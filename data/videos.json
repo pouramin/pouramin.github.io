@@ -2,8 +2,16 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-12-07T00:07:19+00:00",
+  "feedUpdatedAt": "2026-12-08T15:30:15+00:00",
   "videos": [
+    {
+      "videoId": "i__U1xhwBgI",
+      "title": "600 ساعت تا مهندس هوش مصنوعی شدن | نقشه راه کامل 2027",
+      "publishedAt": "2026-12-08T15:30:14+00:00",
+      "updatedAt": "2026-12-08T15:30:15+00:00",
+      "url": "https://www.youtube.com/watch?v=i__U1xhwBgI",
+      "thumbnail": "https://i.ytimg.com/vi/i__U1xhwBgI/maxresdefault.jpg"
+    },
     {
       "videoId": "iid35btsi24",
       "title": "Plan Mode در Claude Code: اول نقشه، بعد ویرایش (Shift+Tab)",
@@ -48,7 +56,7 @@
       "videoId": "IrMv24u32PE",
       "title": "با Rever Browser از روی یه سایت، اپ دسکتاپ ساختم | مهندسی معکوس با AI",
       "publishedAt": "2026-12-04T15:00:38+00:00",
-      "updatedAt": "2026-12-07T00:07:19+00:00",
+      "updatedAt": "2026-12-07T20:08:55+00:00",
       "url": "https://www.youtube.com/watch?v=IrMv24u32PE",
       "thumbnail": "https://i.ytimg.com/vi/IrMv24u32PE/maxresdefault.jpg"
     },
@@ -56,7 +64,7 @@
       "videoId": "PH0hrSM_T4E",
       "title": "ساخت بازی با Pillowfort گوگل | نبض هوش مصنوعی",
       "publishedAt": "2026-12-04T03:30:34+00:00",
-      "updatedAt": "2026-12-04T09:06:12+00:00",
+      "updatedAt": "2026-12-06T21:06:16+00:00",
       "url": "https://www.youtube.com/watch?v=PH0hrSM_T4E",
       "thumbnail": "https://i.ytimg.com/vi/PH0hrSM_T4E/maxresdefault.jpg"
     },
@@ -64,7 +72,7 @@
       "videoId": "vFDMu7zlD24",
       "title": "Subagent در Claude Code: کار شلوغ توی context جدا، فقط خلاصه برمی‌گرده",
       "publishedAt": "2026-12-03T18:30:36+00:00",
-      "updatedAt": "2026-12-03T18:30:42+00:00",
+      "updatedAt": "2026-12-06T21:09:13+00:00",
       "url": "https://www.youtube.com/watch?v=vFDMu7zlD24",
       "thumbnail": "https://i.ytimg.com/vi/vFDMu7zlD24/maxresdefault.jpg"
     },
@@ -91,14 +99,6 @@
       "updatedAt": "2026-12-04T22:18:08+00:00",
       "url": "https://www.youtube.com/watch?v=NPkZIAIP3a8",
       "thumbnail": "https://i.ytimg.com/vi/NPkZIAIP3a8/maxresdefault.jpg"
-    },
-    {
-      "videoId": "9VT12UVxRfo",
-      "title": "DeepSeek V4.1 رایگان و بدون سانسور | بدون ویزا کارت و شماره خارجی",
-      "publishedAt": "2026-12-01T16:00:07+00:00",
-      "updatedAt": "2026-12-04T22:19:29+00:00",
-      "url": "https://www.youtube.com/watch?v=9VT12UVxRfo",
-      "thumbnail": "https://i.ytimg.com/vi/9VT12UVxRfo/maxresdefault.jpg"
     }
   ]
 }
