@@ -2,8 +2,16 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-12-09T09:40:06+00:00",
+  "feedUpdatedAt": "2026-12-11T16:37:04+00:00",
   "videos": [
+    {
+      "videoId": "aVGM6hVOoSA",
+      "title": "وایب کدینگ چیست؟ ساخت یک پلاگین واقعی بدون کدنویسی! | Vibe Coding",
+      "publishedAt": "2026-12-11T16:37:03+00:00",
+      "updatedAt": "2026-12-11T16:37:04+00:00",
+      "url": "https://www.youtube.com/watch?v=aVGM6hVOoSA",
+      "thumbnail": "https://i.ytimg.com/vi/aVGM6hVOoSA/maxresdefault.jpg"
+    },
     {
       "videoId": "i__U1xhwBgI",
       "title": "600 ساعت تا مهندس هوش مصنوعی شدن | نقشه راه کامل 2027",
@@ -91,14 +99,6 @@
       "updatedAt": "2026-12-05T21:06:22+00:00",
       "url": "https://www.youtube.com/watch?v=BqxPMIzV0YY",
       "thumbnail": "https://i.ytimg.com/vi/BqxPMIzV0YY/maxresdefault.jpg"
-    },
-    {
-      "videoId": "NPkZIAIP3a8",
-      "title": "آمازون ارگو(Amazon Ergo 1.0) منتشر شد  #هوش_مصنوعی",
-      "publishedAt": "2026-12-02T03:30:08+00:00",
-      "updatedAt": "2026-12-04T22:18:08+00:00",
-      "url": "https://www.youtube.com/watch?v=NPkZIAIP3a8",
-      "thumbnail": "https://i.ytimg.com/vi/NPkZIAIP3a8/maxresdefault.jpg"
     }
   ]
 }
