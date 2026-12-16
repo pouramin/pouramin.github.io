@@ -2,8 +2,16 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-12-15T08:03:05+00:00",
+  "feedUpdatedAt": "2026-12-16T16:26:04+00:00",
   "videos": [
+    {
+      "videoId": "6F7Gmf4t2MU",
+      "title": "آیا میشه جلوی مهندسی معکوس با هوش مصنوعی را گرفت؟ تست واقعی باBLA و Codex",
+      "publishedAt": "2026-12-16T16:00:31+00:00",
+      "updatedAt": "2026-12-16T16:26:04+00:00",
+      "url": "https://www.youtube.com/watch?v=6F7Gmf4t2MU",
+      "thumbnail": "https://i.ytimg.com/vi/6F7Gmf4t2MU/maxresdefault.jpg"
+    },
     {
       "videoId": "J7g5ovId0iY",
       "title": "هوش مصنوعی رایگان و آفلاین؛ اجرای مدل 27 میلیارد پارامتری بدون کارت گرافیک!",
@@ -16,7 +24,7 @@
       "videoId": "aVGM6hVOoSA",
       "title": "وایب کدینگ چیست؟ ساخت یک پلاگین واقعی بدون کدنویسی! | Vibe Coding",
       "publishedAt": "2026-12-11T16:37:03+00:00",
-      "updatedAt": "2026-12-14T18:05:20+00:00",
+      "updatedAt": "2026-12-14T21:55:55+00:00",
       "url": "https://www.youtube.com/watch?v=aVGM6hVOoSA",
       "thumbnail": "https://i.ytimg.com/vi/aVGM6hVOoSA/maxresdefault.jpg"
     },
@@ -91,14 +99,6 @@
       "updatedAt": "2026-12-06T21:09:13+00:00",
       "url": "https://www.youtube.com/watch?v=vFDMu7zlD24",
       "thumbnail": "https://i.ytimg.com/vi/vFDMu7zlD24/maxresdefault.jpg"
-    },
-    {
-      "videoId": "3IJlWAPGkCk",
-      "title": "مدل‌های صوتی جدید Gemini 4  منتشر شدند! ایجنت‌های Chat GPT برای کاربران پلاس",
-      "publishedAt": "2026-12-03T03:30:08+00:00",
-      "updatedAt": "2026-12-05T21:05:28+00:00",
-      "url": "https://www.youtube.com/watch?v=3IJlWAPGkCk",
-      "thumbnail": "https://i.ytimg.com/vi/3IJlWAPGkCk/maxresdefault.jpg"
     }
   ]
 }
