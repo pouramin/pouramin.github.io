@@ -1,8 +1,18 @@
 {
   "owner": "pouramin",
   "generatedFrom": "public TunnelLab companion repositories",
-  "count": 10,
+  "count": 11,
   "entries": [
+    {
+      "repo": "EXAONE",
+      "title": "K-EXAONE in OpenCode · TunnelLab",
+      "headline": "K-EXAONE in OpenCode .",
+      "description": "Set up LG K-EXAONE in OpenCode on Windows. Get the two-account configuration and Subtitle QC, the offline SRT editor from the TunnelLab coding test.",
+      "siteUrl": "https://pouramin.dev/EXAONE/",
+      "repoUrl": "https://github.com/pouramin/EXAONE",
+      "createdAt": "2026-12-19T10:20:33Z",
+      "updatedAt": "2026-12-19T12:34:33Z"
+    },
     {
       "repo": "AIEngineer",
       "title": "نقشه راه مهندس هوش مصنوعی 2027 | TunnelLab",
