@@ -2,8 +2,16 @@
   "channelId": "UCq7sUDbAbuaiYztM-IBO0aQ",
   "channelName": "TunnelLab",
   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq7sUDbAbuaiYztM-IBO0aQ",
-  "feedUpdatedAt": "2026-12-23T08:07:48+00:00",
+  "feedUpdatedAt": "2026-12-24T08:35:28+00:00",
   "videos": [
+    {
+      "videoId": "g5NEriCfCnc",
+      "title": "طراحی مدل سه‌بعدی رایگان با Claude Code | تست Claude 3D Builds",
+      "publishedAt": "2026-12-23T17:00:22+00:00",
+      "updatedAt": "2026-12-24T08:28:52+00:00",
+      "url": "https://www.youtube.com/watch?v=g5NEriCfCnc",
+      "thumbnail": "https://i.ytimg.com/vi/g5NEriCfCnc/maxresdefault.jpg"
+    },
     {
       "videoId": "OFq5FzMO_ms",
       "title": "جایگزین رایگان Skydive؛ کنترل کامپیوتر با هوش مصنوعی | OpenSky",
@@ -16,7 +24,7 @@
       "videoId": "chmipIt_-s8",
       "title": "هوش مصنوعی رایگان LG با 750 میلیارد پارامتر| تست واقعی K-EXAONE",
       "publishedAt": "2026-12-19T16:00:13+00:00",
-      "updatedAt": "2026-12-20T06:46:39+00:00",
+      "updatedAt": "2026-12-22T22:05:27+00:00",
       "url": "https://www.youtube.com/watch?v=chmipIt_-s8",
       "thumbnail": "https://i.ytimg.com/vi/chmipIt_-s8/maxresdefault.jpg"
     },
@@ -40,7 +48,7 @@
       "videoId": "aVGM6hVOoSA",
       "title": "وایب کدینگ چیست؟ ساخت یک پلاگین واقعی بدون کدنویسی! | Vibe Coding",
       "publishedAt": "2026-12-11T16:37:03+00:00",
-      "updatedAt": "2026-12-14T21:55:55+00:00",
+      "updatedAt": "2026-12-24T08:35:28+00:00",
       "url": "https://www.youtube.com/watch?v=aVGM6hVOoSA",
       "thumbnail": "https://i.ytimg.com/vi/aVGM6hVOoSA/maxresdefault.jpg"
     },
@@ -91,14 +99,6 @@
       "updatedAt": "2026-12-07T22:54:58+00:00",
       "url": "https://www.youtube.com/watch?v=TtifSTll7Uk",
       "thumbnail": "https://i.ytimg.com/vi/TtifSTll7Uk/maxresdefault.jpg"
-    },
-    {
-      "videoId": "IrMv24u32PE",
-      "title": "با Rever Browser از روی یه سایت، اپ دسکتاپ ساختم | مهندسی معکوس با AI",
-      "publishedAt": "2026-12-04T15:00:38+00:00",
-      "updatedAt": "2026-12-07T22:51:24+00:00",
-      "url": "https://www.youtube.com/watch?v=IrMv24u32PE",
-      "thumbnail": "https://i.ytimg.com/vi/IrMv24u32PE/maxresdefault.jpg"
     }
   ]
 }
